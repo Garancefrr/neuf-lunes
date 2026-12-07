@@ -27,6 +27,7 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:23px;margin:28px 0 6px}p,
 <li><strong>Ta situation</strong> (trimestre ou allaitement, immunité à la toxoplasmose) : pour adapter la réponse. Ce sont des données de santé. Elles restent sur ton téléphone et sont envoyées seulement au moment d'une analyse.</li>
 <li><strong>Ton compte Google</strong> : seulement un identifiant technique, transformé pour ne pas être lisible. Ni ton nom, ni ton e-mail.</li>
 <li><strong>Ton historique</strong> : les 8 dernières vérifications, uniquement sur ton téléphone.</li>
+<li><strong>La mesure d'audience</strong> : le nombre de visites, la page vue, le pays et le type d'appareil, de façon anonyme et sans cookie. Elle sert seulement à savoir si l'appli est utilisée.</li>
 <li><strong>Tes signalements</strong>, si tu en envoies : ton message, le nom du produit, le verdict et ta période, sans photo ni identifiant de compte. Ils servent à corriger les erreurs et sont supprimés après 90 jours.</li>
 </ul>
 <h2>Sur quelle base ?</h2>

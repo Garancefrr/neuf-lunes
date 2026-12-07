@@ -8,7 +8,7 @@ self.addEventListener("activate", (e) => {
 });
 self.addEventListener("fetch", (e) => {
   const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== location.origin || req.url.includes("/api/")) return;
+  if (req.method !== "GET" || new URL(req.url).origin !== location.origin || req.url.includes("/api/") || req.url.includes("/_vercel/")) return;
   // Réseau d'abord (pour avoir toujours la dernière version), copie locale si pas de réseau
   e.respondWith(fetch(req).then((r) => { const copie = r.clone(); caches.open(CACHE).then((c) => c.put(req, copie)); return r; }).catch(() => caches.match(req).then((r) => r || caches.match("/"))));
 });
